@@ -15,7 +15,7 @@ The orange star marks the source. Compare the four diagonal neighbors at equal d
 Use Python 3.12 in a fresh environment. No external data is required.
 
 ```bash
-git clone https://github.com/JiayuEllieSu/WACCCN.git
+git clone https://github.com/superposedly/WACCCN.git
 cd WACCCN
 python -m pip install -r examples/requirements.txt
 python -m examples.demo
